@@ -1,0 +1,65 @@
+
+body {
+    background-color: #101B35;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    color: #9CCFFF;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 18px;
+    margin: 20px;
+}
+
+input {
+    padding: 12px;
+    width: 150px;
+    border: 2px solid #9CCFFF;
+    border-radius: 8px;
+    font-size: 18px;
+    text-align: center;
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #5294D6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background-color: #3475B5;
+}
+
+#guessMessage {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#guessList {
+    color: #B8D9F5;
+}
+
+#triesMessage {
+    color: #FFD166;
+}
+
+#gamesWon {
+    color: #75D69C;
+}
+
+#gamesLost {
+    color: #FF8585;
+}
